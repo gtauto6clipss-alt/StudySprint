@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ef">
+  <title>StudySprint — make room for focus</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="StudySprint home"><span class="brand-mark">S</span><span>study<span class="brand-light">sprint</span></span></a>
+      <span class="today"><span class="live-dot"></span> YOUR QUIET CORNER</span>
+    </header>
+
+    <section class="hero">
+      <div class="eyebrow">A LITTLE PROGRESS ADDS UP</div>
+      <h1>Make room for<br><em>your focus.</em></h1>
+      <p class="intro">One thing at a time. You’ve got this.</p>
+    </section>
+
+    <section class="workspace" aria-label="Focus timer and tasks">
+      <article class="timer-card">
+        <div class="card-head"><div><span class="mini-label">YOUR SESSION</span><h2 id="mode-title">Focus time</h2></div><span class="session-pill"><span class="live-dot"></span><span id="status">READY WHEN YOU ARE</span></span></div>
+        <div class="mode-switch" role="group" aria-label="Timer mode"><button class="mode active" data-minutes="25" data-name="Focus time">Focus <span>25 min</span></button><button class="mode" data-minutes="5" data-name="Short break">Short break <span>5 min</span></button></div>
+        <div class="clock-wrap"><svg class="ring" viewBox="0 0 260 260" aria-hidden="true"><circle class="ring-track" cx="130" cy="130" r="116"/><circle id="progress" class="ring-progress" cx="130" cy="130" r="116"/></svg><div class="clock"><div class="clock-time" id="clock">25:00</div><div class="clock-caption" id="clock-caption">READY TO BEGIN</div></div></div>
+        <div class="timer-actions"><button id="start" class="primary">Start focusing <span aria-hidden="true">→</span></button><button id="reset" class="reset" aria-label="Reset timer" title="Reset timer">↻</button></div>
+        <p class="gentle-note"><span>✳</span> Take a breath. Start when you’re ready.</p>
+      </article>
+
+      <article class="tasks-card">
+        <div class="task-heading"><div><span class="mini-label">KEEP IT SIMPLE</span><h2>Today’s tasks</h2></div><span class="task-count" id="task-count">0 DONE</span></div>
+        <p class="task-sub">Small steps still move you forward.</p>
+        <form id="task-form" class="add-task"><label class="sr-only" for="task-input">Add a task</label><input id="task-input" maxlength="80" placeholder="Add something you want to do…" autocomplete="off"><button aria-label="Add task" type="submit">+</button></form>
+        <ul id="task-list" class="task-list"></ul>
+        <div id="empty" class="empty"><span class="empty-star">✳</span><span>Your list is a fresh page.<br>Add one small thing to begin.</span></div>
+        <footer class="task-footer"><span>Made for a calmer kind of productive.</span><span class="footer-spark">✳</span></footer>
+      </article>
+    </section>
+    <footer class="page-footer">A softer pace. A clearer mind. <span>© STUDYSPRINT</span></footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
